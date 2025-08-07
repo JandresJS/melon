@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>melon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>melon</h1>
+    </header>
+    <section class="search-section">
+        <div class="search-box">
+            <span class="icon-lupa">&#128269;</span>
+            <input type="text" placeholder="Buscar">
+        </div>
+    </section>
+    <nav class="carousel">
+        <button id="btn-todos">Todos</button>
+        <button id="btn-grupos">Grupos</button>
+        <button id="btn-preferidos">Preferidos</button>
+        <button id="btn-agregar">Agregar</button>
+    </nav>
+    <main>
+        <ul class="contact-list">
+            <!-- Los contactos se insertan dinámicamente aquí -->
+        </ul>
+        <!-- Botones de acciones generales al final de los contactos -->
+        <div class="general-actions">
+            <button class="btn-green-red" id="btn-eliminar-contacto">Eliminar contacto</button>
+            <button class="btn-green-red" id="btn-eliminar-grupo">Eliminar grupo</button>
+            <button class="btn-green-red" id="btn-salir-grupo">Salir de grupo</button>
+        </div>
+    </main>
+    <script src="scrip.js"></script>
+</body>
+</html>
